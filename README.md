@@ -26,14 +26,14 @@ artifacts you use without a version.
 
 ## Managed artifacts
 
-| Artifact | What it is | Version in BOM 2.2.0 |
+| Artifact | What it is | Version in BOM 2.3.0 |
 |---|---|---|
-| `org.rulii:rulii` | The rule engine | 2.2.0 |
-| `org.rulii:rulii-spring` | Spring and Spring Boot integration | 2.2.0 |
-| `org.rulii:rulii-bean-validation` | Jakarta Bean Validation provider backed by rulii (not certified; see [specification coverage](https://rulii.org/bean-validation/spec-coverage/)) | 1.0.0 |
-| `org.rulii:rulii-explorer-core` | Rule explorer model and services | 1.1.0 |
-| `org.rulii:rulii-explorer-ui` | Rule explorer web UI | 1.1.0 |
-| `org.rulii:rulii-explorer-spring-boot-starter` | Spring Boot starter for the explorer | 1.1.0 |
+| `org.rulii:rulii` | The rule engine | 2.3.0 |
+| `org.rulii:rulii-spring` | Spring and Spring Boot integration | 2.3.0 |
+| `org.rulii:rulii-bean-validation` | Jakarta Bean Validation provider backed by rulii (not certified; see [specification coverage](https://rulii.org/bean-validation/spec-coverage/)) | 1.1.0 |
+| `org.rulii:rulii-explorer-core` | Rule explorer model and services | 1.2.0 |
+| `org.rulii:rulii-explorer-ui` | Rule explorer web UI | 1.2.0 |
+| `org.rulii:rulii-explorer-spring-boot-starter` | Spring Boot starter for the explorer | 1.2.0 |
 
 Only rulii artifacts are managed. Spring, Jakarta, Janino and GraalJS versions are left to your project or to
 the Spring Boot BOM, so importing this BOM never conflicts with another one.
@@ -48,7 +48,7 @@ the Spring Boot BOM, so importing this BOM never conflicts with another one.
         <dependency>
             <groupId>org.rulii</groupId>
             <artifactId>rulii-bom</artifactId>
-            <version>2.2.0</version>
+            <version>2.3.0</version>
             <type>pom</type>
             <scope>import</scope>
         </dependency>
@@ -71,7 +71,7 @@ the Spring Boot BOM, so importing this BOM never conflicts with another one.
 
 ```kotlin
 dependencies {
-    implementation(platform("org.rulii:rulii-bom:2.2.0"))
+    implementation(platform("org.rulii:rulii-bom:2.3.0"))
     implementation("org.rulii:rulii")
     implementation("org.rulii:rulii-spring")
 }
@@ -84,9 +84,9 @@ disjoint sets of artifacts.
 
 ## Versioning
 
-The BOM version follows the rulii core version it pins: BOM `2.2.0` pins `rulii` `2.2.0`. When a companion
+The BOM version follows the rulii core version it pins: BOM `2.3.0` pins `rulii` `2.3.0`. When a companion
 library releases without a core release, the BOM re-releases with a fourth segment against the same core:
-`2.2.0.1`, `2.2.0.2`, and so on. Always use the latest BOM for your rulii line.
+`2.3.0.1`, `2.3.0.2`, and so on. Always use the latest BOM for your rulii line.
 
 ## Building
 

@@ -6,7 +6,7 @@
 
     <groupId>org.rulii</groupId>
     <artifactId>rulii-bom</artifactId>
-    <version>2.3.0-SNAPSHOT</version>
+    <version>2.3.0</version>
 
     <packaging>pom</packaging>
 
@@ -33,7 +33,7 @@
 
     <!--
         The BOM version follows the rulii core version it pins. When a companion library releases on its own,
-        the BOM re-releases with a fourth segment (2.2.0.1, 2.2.0.2, ...) against the same core.
+        the BOM re-releases with a fourth segment (2.3.0.1, 2.3.0.2, ...) against the same core.
 
         Only rulii artifacts are managed here. Spring, Jakarta, Janino and GraalJS versions are deliberately
         left to the consumer (or to the Spring Boot BOM), so importing this BOM never fights another one.
@@ -41,10 +41,10 @@
     <properties>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
 
-        <rulii.version>2.2.0</rulii.version>
-        <rulii-spring.version>2.2.0</rulii-spring.version>
-        <rulii-bean-validation.version>1.0.0</rulii-bean-validation.version>
-        <rulii-explorer.version>1.1.0</rulii-explorer.version>
+        <rulii.version>2.3.0</rulii.version>
+        <rulii-spring.version>2.3.0</rulii-spring.version>
+        <rulii-bean-validation.version>1.1.0</rulii-bean-validation.version>
+        <rulii-explorer.version>1.2.0</rulii-explorer.version>
 
         <central-publishing-plugin.version>0.11.0</central-publishing-plugin.version>
         <maven-gpg-plugin.version>3.2.8</maven-gpg-plugin.version>
